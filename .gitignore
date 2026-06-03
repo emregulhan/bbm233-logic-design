@@ -1,0 +1,21 @@
+# Build artifacts
+*.class
+*.o
+*.out
+*.exe
+a.out
+bin/
+build/
+target/
+# Python
+__pycache__/
+*.pyc
+*.pem
+.venv/
+venv/
+# IoT/Arduino
+.pio/
+.vscode/
+# OS
+.DS_Store
+Thumbs.db
